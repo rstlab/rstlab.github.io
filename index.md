@@ -21,7 +21,7 @@
 
 ## 指導教授
 
-{% include portrait.html lookup="peng-tsu-yi" %}
+{% include portrait.html lookup="teacher" %}
 
 {% include button.html link="research" text="研究與論文" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
 {% include button.html link="projects" text="研究專案" icon="fa-solid fa-arrow-right" flip=true style="bare" %}
