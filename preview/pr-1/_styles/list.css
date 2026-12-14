@@ -1,0 +1,23 @@
+@charset "UTF-8";
+ul,
+ol {
+  margin: 20px 0;
+  padding-left: 40px;
+}
+
+ul {
+  list-style-type: square;
+}
+
+li {
+  margin: 5px 0;
+  padding-left: 10px;
+  text-align: left; /* justify 會在中英混排換行時撐開字距（手機版專利列表） */
+  line-height: var(--spacing);
+}
+li ul,
+li ol {
+  margin: 0;
+}
+
+/*# sourceMappingURL=list.css.map */
