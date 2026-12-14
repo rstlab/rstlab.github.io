@@ -14,7 +14,7 @@ ul {
 li {
   margin: 5px 0;
   padding-left: 10px;
-  text-align: justify;
+  text-align: left; /* justify 會在中英混排換行時撐開字距（手機版專利列表） */
   line-height: var(--spacing);
 
   ul,
